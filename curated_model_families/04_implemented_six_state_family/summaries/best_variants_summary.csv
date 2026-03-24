@@ -1,0 +1,4 @@
+label,role,branch,config_name,start,selection_score,rmse_test,rmse_full_replay,annual_late_year_rmse,daily_amplitude_ratio_full_replay,wall_flux_full_replay_rmse_mean
+Balanced tradeoff,"Best overall compromise across short-window fit, full-year replay, and physical plausibility.",control_ce_moonshot_55k,cycle00_moonshot_55k_hvac,0,0.1777502286287051,0.6438597038672143,0.9102723205517056,0.9096656657074824,,48.74937996825818
+Annual specialist,"Best full-year replay in the retained six-state family, at the cost of weaker short-window fit.",control_ce_grand_timing_55k,cycle00_grand_timing_55k_hvac_solar,3,0.2888043964426858,0.7852588160647782,0.8244800308877165,1.1529802072391555,,44.816097569637506
+Late-year specialist,"Best late-year / difficult-segment replay, with weaker annual balance.",control_ce_grand_timing_55k,cycle00_grand_timing_55k_hvac_solar,0,0.2488415250680209,0.5533435517063755,1.003715911947261,0.8950543967681748,,50.310852169403915

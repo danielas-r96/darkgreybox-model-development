@@ -1,0 +1,15 @@
+timestamp,cycle_index,status,message
+2026-03-14T16:56:57-05:00,0,alive_or_confirmed,A_5state is effectively ruled out as a lead family relative to the current best directions.
+2026-03-14T16:56:57-05:00,0,alive_or_confirmed,C_6state_lag with explicit solar and internal gain partitioning remains the strongest multi-horizon physics-direction family.
+2026-03-14T16:56:57-05:00,0,alive_or_confirmed,"Some low-RMSE local winners collapse under long-horizon replay, so the loop should not optimize only for the original test window."
+2026-03-14T16:56:57-05:00,0,alive_or_confirmed,Historically strong C_6state_lag split-gain candidates cluster in a high-storage corner with elevated Ci and Cm.
+2026-03-14T16:56:57-05:00,0,alive_or_confirmed,Leading split-gain C solutions prefer relatively low Rmi/Rsm once gains are routed explicitly.
+2026-03-14T16:56:57-05:00,0,alive_or_confirmed,The leading C split-gain solutions favor low-to-moderate tau_solar_h rather than extremely slow solar delivery.
+2026-03-14T16:56:57-05:00,0,weak_or_falsified,OA lock vs unlock is not decisively separated by the current historical evidence alone.
+2026-03-14T16:56:57-05:00,0,weak_or_falsified,Nonlinear solar mapping has been explored historically but has not been the main multi-horizon breakthrough so far.
+2026-03-14T16:56:57-05:00,0,next_territory,cycle00_moonshot_55k_sensor: Final moonshot timing search at fixed Ce=5.5e+04: test sensor as a timing/alignment rescue while re-optimizing the remaining thermal parameters.
+2026-03-14T16:56:57-05:00,0,next_territory,cycle00_moonshot_55k_solar: Final moonshot timing search at fixed Ce=5.5e+04: test solar as a timing/alignment rescue while re-optimizing the remaining thermal parameters.
+2026-03-14T16:56:57-05:00,0,next_territory,cycle00_moonshot_55k_qint: Final moonshot timing search at fixed Ce=5.5e+04: test qint as a timing/alignment rescue while re-optimizing the remaining thermal parameters.
+2026-03-14T16:56:57-05:00,0,next_territory,cycle00_moonshot_55k_hvac: Final moonshot timing search at fixed Ce=5.5e+04: test hvac as a timing/alignment rescue while re-optimizing the remaining thermal parameters.
+2026-03-14T16:56:57-05:00,0,next_territory,cycle00_moonshot_55k_solar_qint: Final moonshot timing search at fixed Ce=5.5e+04: test solar+qint as a timing/alignment rescue while re-optimizing the remaining thermal parameters.
+2026-03-14T16:56:57-05:00,0,next_territory,cycle00_moonshot_55k_full_combo: Final moonshot timing search at fixed Ce=5.5e+04: test full+combo as a timing/alignment rescue while re-optimizing the remaining thermal parameters.

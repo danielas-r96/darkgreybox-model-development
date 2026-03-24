@@ -1,0 +1,15 @@
+timestamp,cycle_index,status,message
+2026-03-15T07:08:54-05:00,0,alive_or_confirmed,A_5state is effectively ruled out as a lead family relative to the current best directions.
+2026-03-15T07:08:54-05:00,0,alive_or_confirmed,C_6state_lag with explicit solar and internal gain partitioning remains the strongest multi-horizon physics-direction family.
+2026-03-15T07:08:54-05:00,0,alive_or_confirmed,"Some low-RMSE local winners collapse under long-horizon replay, so the loop should not optimize only for the original test window."
+2026-03-15T07:08:54-05:00,0,alive_or_confirmed,Historically strong C_6state_lag split-gain candidates cluster in a high-storage corner with elevated Ci and Cm.
+2026-03-15T07:08:54-05:00,0,alive_or_confirmed,Leading split-gain C solutions prefer relatively low Rmi/Rsm once gains are routed explicitly.
+2026-03-15T07:08:54-05:00,0,alive_or_confirmed,The leading C split-gain solutions favor low-to-moderate tau_solar_h rather than extremely slow solar delivery.
+2026-03-15T07:08:54-05:00,0,weak_or_falsified,OA lock vs unlock is not decisively separated by the current historical evidence alone.
+2026-03-15T07:08:54-05:00,0,weak_or_falsified,Nonlinear solar mapping has been explored historically but has not been the main multi-horizon breakthrough so far.
+2026-03-15T07:08:54-05:00,0,next_territory,cycle00_grand_solar_55k_solar_hvac: Start from the strongest solar-timing row and add HVAC lag so local and late-year gains do not come at the cost of annual drift.
+2026-03-15T07:08:54-05:00,0,next_territory,cycle00_grand_solar_55k_solar_sensor: Pair the strongest solar-timing row with sensor alignment to distinguish true solar-response mismatch from apparent delay caused by measurement timing.
+2026-03-15T07:08:54-05:00,0,next_territory,cycle00_grand_solar_55k_solar_hvac_sensor: Test whether the best solar-timing signal needs both HVAC lag and sensor alignment to convert its short-window gains into a balanced annual winner.
+2026-03-15T07:08:54-05:00,0,next_territory,cycle00_grand_solar_55k_solar_moderate_tau: Keep the strong solar advance but tame obviously too-fast or too-air-dominant solar response so the model can keep the timing benefit without exaggerated amplitude.
+2026-03-15T07:08:54-05:00,0,next_territory,cycle00_grand_solar_55k_solar_mass_buffer: Test whether the solar-shift branch needs more interior storage and a less air-dominant solar partition rather than more timing changes.
+2026-03-15T07:08:54-05:00,0,next_territory,cycle00_grand_solar_55k_solar_fullreplay_blend: Blend the best full-year solar row with HVAC lag to see whether the slow-solar/high-Cm regime can recover local fit without losing its annual replay advantage.

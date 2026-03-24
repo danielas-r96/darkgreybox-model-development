@@ -1,0 +1,12 @@
+{
+  "abs_corr_qsolar": 0.1470235429523572,
+  "bundle_dir": "/Users/danielsalinas/Desktop/DTU/TimeSeries_SpecialCourse/autonomous_research_loop_output/control_ce_grand_timing_55k/reports/plots/latest_by_family/c_6state_lag_timing_55k",
+  "config_name": "cycle00_grand_timing_55k_hvac_qint",
+  "cycle_index": 0,
+  "daily_amp_ratio_mean_test": 1.1487975629109002,
+  "family": "C_6state_lag_timing_55k",
+  "generated_at": "2026-03-15T07:05:05-05:00",
+  "model": "C_6state_lag",
+  "rmse_test": 0.6947844423258297,
+  "weighted_score": 0.19317486847790616
+}

@@ -1,0 +1,15 @@
+timestamp,cycle_index,status,message
+2026-03-15T07:05:05-05:00,0,alive_or_confirmed,A_5state is effectively ruled out as a lead family relative to the current best directions.
+2026-03-15T07:05:05-05:00,0,alive_or_confirmed,C_6state_lag with explicit solar and internal gain partitioning remains the strongest multi-horizon physics-direction family.
+2026-03-15T07:05:05-05:00,0,alive_or_confirmed,"Some low-RMSE local winners collapse under long-horizon replay, so the loop should not optimize only for the original test window."
+2026-03-15T07:05:05-05:00,0,alive_or_confirmed,Historically strong C_6state_lag split-gain candidates cluster in a high-storage corner with elevated Ci and Cm.
+2026-03-15T07:05:05-05:00,0,alive_or_confirmed,Leading split-gain C solutions prefer relatively low Rmi/Rsm once gains are routed explicitly.
+2026-03-15T07:05:05-05:00,0,alive_or_confirmed,The leading C split-gain solutions favor low-to-moderate tau_solar_h rather than extremely slow solar delivery.
+2026-03-15T07:05:05-05:00,0,weak_or_falsified,OA lock vs unlock is not decisively separated by the current historical evidence alone.
+2026-03-15T07:05:05-05:00,0,weak_or_falsified,Nonlinear solar mapping has been explored historically but has not been the main multi-horizon breakthrough so far.
+2026-03-15T07:05:05-05:00,0,next_territory,cycle00_grand_timing_55k_hvac_sensor: Combine the best balanced 55k HVAC-lag row with sensor alignment to test whether the remaining shoulder-season drift is partly measurement timing.
+2026-03-15T07:05:05-05:00,0,next_territory,cycle00_grand_timing_55k_hvac_solar: Combine the best balanced 55k HVAC-lag row with solar timing to reduce overly warm and persistent solar-response windows.
+2026-03-15T07:05:05-05:00,0,next_territory,"cycle00_grand_timing_55k_hvac_solar_sensor: Test whether balanced 55k performance improves when HVAC lag, solar timing, and measurement alignment act together rather than separately."
+2026-03-15T07:05:05-05:00,0,next_territory,cycle00_grand_timing_55k_hvac_qint: Check whether shoulder-season warmth is partly internal-gain timing rather than solar timing by pairing qint shift with the balanced HVAC-lag anchor.
+2026-03-15T07:05:05-05:00,0,next_territory,cycle00_grand_timing_55k_hvac_solar_moderate: Keep the strong 55k HVAC+solar timing idea but force a more moderate solar-response shape so improvements do not come only from the fastest air-side compensation corners.
+2026-03-15T07:05:05-05:00,0,next_territory,cycle00_grand_timing_55k_hvac_solar_mass_buffer: Revisit the better full-year solar solution under the balanced HVAC lag anchor and ask whether a larger interior mass buffer can absorb solar heat without the worst amplitude blow-up.

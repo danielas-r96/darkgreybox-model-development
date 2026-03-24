@@ -1,0 +1,12 @@
+{
+  "abs_corr_qsolar": 0.0314529650273803,
+  "bundle_dir": "/Users/danielsalinas/Desktop/DTU/TimeSeries_SpecialCourse/autonomous_research_loop_output/control_ce_moonshot_55k/reports/plots/latest_by_family/c_6state_lag_ce_moonshot",
+  "config_name": "cycle00_moonshot_55k_hvac",
+  "cycle_index": 0,
+  "daily_amp_ratio_mean_test": 1.3335558807989611,
+  "family": "C_6state_lag_ce_moonshot",
+  "generated_at": "2026-03-14T16:56:57-05:00",
+  "model": "C_6state_lag",
+  "rmse_test": 0.6438597038672143,
+  "weighted_score": 0.1777502286287051
+}

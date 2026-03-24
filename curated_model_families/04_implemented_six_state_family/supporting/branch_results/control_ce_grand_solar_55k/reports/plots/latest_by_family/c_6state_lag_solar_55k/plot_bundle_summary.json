@@ -1,0 +1,12 @@
+{
+  "abs_corr_qsolar": 0.012805897078681,
+  "bundle_dir": "/Users/danielsalinas/Desktop/DTU/TimeSeries_SpecialCourse/autonomous_research_loop_output/control_ce_grand_solar_55k/reports/plots/latest_by_family/c_6state_lag_solar_55k",
+  "config_name": "cycle00_grand_solar_55k_solar_hvac_sensor",
+  "cycle_index": 0,
+  "daily_amp_ratio_mean_test": 1.395761849773853,
+  "family": "C_6state_lag_solar_55k",
+  "generated_at": "2026-03-15T07:08:54-05:00",
+  "model": "C_6state_lag",
+  "rmse_test": 0.5714224482841408,
+  "weighted_score": 0.1796064719736821
+}
