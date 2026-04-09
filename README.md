@@ -1,7 +1,7 @@
 # DarkGreyBox Model Development
 
-This repository is a curated, presentation-ready copy of a grey-box building
-thermal modeling project centered on model-structure development, comparison,
+This repository is a curated copy of a grey-box building thermal modeling
+ project centered on model-structure development, comparison,
  and reproducibility.
 
 It is intentionally smaller than the original working repository and is
